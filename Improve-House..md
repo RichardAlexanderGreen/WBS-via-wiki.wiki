@@ -2,8 +2,6 @@ Goal: [[Improve garage structure.]]
 
 Goal: [[Clean bathroom floor.]]
 
-Goal: [[Remove bio-hazards.]] (Garage and Attic are dependents.)
-
 Goal: [[Replace cellar door and stair.]]
 
 Goal: [[Repair balcony balluster.]]
@@ -11,6 +9,8 @@ Goal: [[Repair balcony balluster.]]
 Goal: [[Back room floor.]]
 
 Goal: [[Remove junk from attic.]]
+
+Goal: [[Remove bio-hazards.]] (Garage and Attic are dependents.)
 
 Goal: [[Heated front sidewalk.]]
 
